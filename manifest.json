@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "image": "ghcr.io/ramyktop-cell/clinic-app@sha256:1176c1b5d21a28e78c5b4fded7e458eb603ddeb99dce86050ecdf4457dc7b7ab",
+  "notes": "الإصدار الأول لخادم المستوصف المحلي",
+  "publishedAt": "2027-01-01T16:52:15.376Z"
+}
